@@ -1,3 +1,10 @@
+## [1.0.18](https://github.com/mini-app-polis/kwalla-dance/compare/v1.0.17...v1.0.18) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump astro from 7.4.12 to 7.4.13 in the minor-and-patch group ([5d79a7c](https://github.com/mini-app-polis/kwalla-dance/commit/5d79a7ca3f4ce3832f453c6af612a9f3c1825acd))
+
 ## [1.0.17](https://github.com/mini-app-polis/kwalla-dance/compare/v1.0.16...v1.0.17) (2026-11-23)
 
 
