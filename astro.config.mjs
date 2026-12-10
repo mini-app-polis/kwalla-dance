@@ -6,8 +6,9 @@ import { defineConfig } from "astro/config";
 // The one piece of live data — Kristen's calendar — is handled in two passes.
 // It is fetched at BUILD time and baked into the HTML (src/lib/calendar.ts),
 // then refreshed in the browser from /api/calendar, a Cloudflare Pages Function
-// at functions/api/calendar.ts. Pages compiles anything under /functions by
-// itself, which is why going live cost no adapter and no change to this file.
+// at functions/api/calendar.ts. CI compiles anything under /functions into the
+// upload beside the built site, which is why going live cost no adapter and no
+// change to this file.
 //
 // So a new event on her phone appears within the endpoint's cache window
 // without a rebuild, and the baked copy is the floor underneath that: it is

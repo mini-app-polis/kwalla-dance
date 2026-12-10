@@ -133,18 +133,14 @@ announce an event weekend; do not promise her same-day accuracy.
 
 - [ ] Push to GitHub. Repo should be under an account **Kristen can
       eventually own**, or transferable to one.
-- [ ] Cloudflare Pages → Connect to Git → build command `npm run build`,
-      output directory `dist`.
+- [x] Cloudflare Pages: deployed by CI (the canonical pipeline in
+      `.github/workflows/ci.yml`), not by Pages' own Git builds.
 - [ ] Point the domain. Registrar should be in her name.
-- [ ] Nothing to configure for `/functions` — Cloudflare Pages compiles it
-      automatically and routes `/api/calendar` to it. Confirm the route
-      answers on the first deploy.
-- [ ] Optional now: the manual rebuild. Calendar changes no longer need it —
-      they arrive live — so it only keeps the baked fallback in the HTML from
-      drifting. Cloudflare Pages → Settings → Builds & deployments → Deploy
-      hooks → create one, then add the URL as a repo secret named
-      `CLOUDFLARE_DEPLOY_HOOK`. `.github/workflows/rebuild.yml` is already
-      written and stays inert until that secret exists.
+- [x] Nothing to configure for `/functions` — CI compiles it into the
+      upload and routes `/api/calendar` to it; the `smoke` job checks the
+      route answers after every deploy.
+- [x] The manual rebuild is retired. Calendar changes arrive live, and the
+      baked fallback in the HTML is refreshed with each release's deploy.
 
 ---
 

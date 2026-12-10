@@ -10,9 +10,10 @@
  * `buildEventList` the build uses, so the live list and the baked-in fallback
  * are byte-identical in shape and ordering.
  *
- * Deployment: Cloudflare Pages picks up /functions automatically. There is no
- * adapter to configure, no key to manage, and `output: "static"` in
- * astro.config.mjs stays exactly as it is.
+ * Deployment: CI compiles /functions into the upload beside the built site
+ * (the canonical pipeline's build stage). There is no adapter to configure, no
+ * key to manage, and `output: "static"` in astro.config.mjs stays exactly as
+ * it is.
  *
  * Note for local dev: `astro dev` does not serve this route, so the page keeps
  * its build-time list and logs nothing. Use `npx wrangler pages dev dist` to

@@ -104,16 +104,14 @@ correctly is a genuinely hard problem and this site does not need it.
 
 ## Deploying
 
-Cloudflare Pages, connected to this repo. Build command `npm run build`,
-output directory `dist`. Environment variables are Pages project variables,
-managed in mini-app-polis/infra (`cloudflare_pages_sites.tf`) from Doppler.
-They reach both the build and `/functions`.
-
-`/functions` needs no configuration — Cloudflare Pages compiles it
-automatically and routes `/api/calendar` to it.
+Cloudflare Pages, deployed by CI: the canonical pipeline from
+`mini-app-polis/.github` (`.github/workflows/ci.yml`) builds the site,
+compiles `/functions` into the upload, and uploads it, the dev site from
+`dev` and production, after a release, from `main`; Pages' own Git builds
+are off. The build reads `PUBLIC_CALENDAR_ICS_URL` from a repository
+variable, and `/api/calendar` reads it at run time from the Pages project's
+variables; both are synced from Doppler by mini-app-polis/infra. The `smoke`
+job checks the deployed site and the endpoint.
 
 Calendar changes no longer need a deploy at all; they arrive through the
-endpoint. The rebuild in `.github/workflows/rebuild.yml` serves only to
-refresh the *baked fallback*, and runs only when started by hand — it no
-longer has a schedule. It stays inert until the repo secret
-`CLOUDFLARE_DEPLOY_HOOK` exists.
+endpoint. The *baked fallback* is refreshed with each release's deploy.
