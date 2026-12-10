@@ -1,3 +1,10 @@
+# [1.1.0](https://github.com/mini-app-polis/kwalla-dance/compare/v1.0.18...v1.1.0) (2026-12-10)
+
+
+### Features
+
+* **ci:** build, test, release and deploy the site through the canonical pipeline ([71fe391](https://github.com/mini-app-polis/kwalla-dance/commit/71fe391e27f519157665a73beb6d5c9674c13c7e))
+
 ## [1.0.18](https://github.com/mini-app-polis/kwalla-dance/compare/v1.0.17...v1.0.18) (2026-12-02)
 
 
