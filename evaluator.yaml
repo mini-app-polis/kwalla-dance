@@ -5,9 +5,9 @@ type: static-site
 
 traits:
   - cloudflare-pages
-  # Deployed via Cloudflare Pages Git integration (auto-deploy on push to main).
-  # The trait records how the site ships; it exempts no rules. ci.yml builds
-  # and scans the site before it reaches Cloudflare.
+  # Deployed to Cloudflare Pages by the canonical pipeline (ci.yml), which
+  # builds the site and uploads it; Pages' own Git builds are off. The trait
+  # records how the site ships; it exempts no rules.
 
 exemptions:
   - rule: CD-002
