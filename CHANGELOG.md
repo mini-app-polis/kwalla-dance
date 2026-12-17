@@ -1,3 +1,10 @@
+## [1.1.2](https://github.com/mini-app-polis/kwalla-dance/compare/v1.1.1...v1.1.2) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** patch vulnerable dependencies (semver) ([38f1d12](https://github.com/mini-app-polis/kwalla-dance/commit/38f1d12fdff7ee4813c55e8d237e76914c877f9f))
+
 ## [1.1.1](https://github.com/mini-app-polis/kwalla-dance/compare/v1.1.0...v1.1.1) (2026-12-14)
 
 
