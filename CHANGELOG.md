@@ -1,3 +1,9 @@
+## [1.1.4](https://github.com/mini-app-polis/kwalla-dance/compare/v1.1.3...v1.1.4) (2026-12-23)
+
+### Bug Fixes
+
+* **deps:** patch vulnerable dependencies (domutils) ([19f654b](https://github.com/mini-app-polis/kwalla-dance/commit/19f654b7ab7392033201a6af2896e57d8c776c4f))
+
 ## [1.1.3](https://github.com/mini-app-polis/kwalla-dance/compare/v1.1.2...v1.1.3) (2026-12-20)
 
 
