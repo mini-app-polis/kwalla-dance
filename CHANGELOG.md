@@ -1,3 +1,9 @@
+## [1.1.5](https://github.com/mini-app-polis/kwalla-dance/compare/v1.1.4...v1.1.5) (2026-12-28)
+
+### Bug Fixes
+
+* **deps:** bump astro from 7.5.1 to 7.5.2 in the dependencies group ([5350a08](https://github.com/mini-app-polis/kwalla-dance/commit/5350a087d07ac9440788b1c06a6bcc4a0d1eed43))
+
 ## [1.1.4](https://github.com/mini-app-polis/kwalla-dance/compare/v1.1.3...v1.1.4) (2026-12-23)
 
 ### Bug Fixes
