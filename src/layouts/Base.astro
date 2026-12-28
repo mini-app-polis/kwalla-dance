@@ -5,6 +5,7 @@ import "../styles/global.css";
 interface Props {
   title?: string;
   description?: string;
+  noindex?: boolean;
 }
 
 const {
@@ -19,12 +20,12 @@ const {
   description = `West Coast Swing — ${site.services
     .map((s) => s.charAt(0).toLowerCase() + s.slice(1))
     .join(", ")}. Based in ${site.home}, ${site.reach}.`,
+  noindex = false,
 } = Astro.props;
 
 const origin = import.meta.env.PUBLIC_SITE_URL ?? site.url;
 const canonical = new URL(Astro.url.pathname, origin).href;
 
-// TODO: generate a real OG image once photos and type are settled.
 const ogImage = new URL("/og/default.png", origin).href;
 
 // TODO: typography is provisional. Bricolage Grotesque and Instrument Sans
@@ -108,6 +109,9 @@ const fontsUrl =
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={title} />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:locale" content="en_US" />
 
@@ -116,11 +120,14 @@ const fontsUrl =
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
 
-    <link rel="canonical" href={canonical} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href={fontsUrl} rel="stylesheet" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#f5f3ea" />
     <script type="application/ld+json" set:html={JSON.stringify(schema)} />
 </head>
 
