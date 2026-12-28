@@ -1,3 +1,9 @@
+## [1.1.6](https://github.com/mini-app-polis/kwalla-dance/compare/v1.1.5...v1.1.6) (2026-12-28)
+
+### Bug Fixes
+
+* **seo:** show kwalla.dance on the share image, and add icons and a not-found page ([fb84f2f](https://github.com/mini-app-polis/kwalla-dance/commit/fb84f2f220a7703860bd188e26c94463b76722a4))
+
 ## [1.1.5](https://github.com/mini-app-polis/kwalla-dance/compare/v1.1.4...v1.1.5) (2026-12-28)
 
 ### Bug Fixes
