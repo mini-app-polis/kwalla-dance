@@ -35,7 +35,7 @@ building — it builds and looks correct today with placeholders in place.
 - [ ] `hero.jpg` — portrait orientation, 4:5.
 - [ ] `portrait.jpg` — the About photo, also 4:5.
 - [ ] Alt text for both, in `site.ts`.
-- [ ] Open Graph image at `public/og/default.png`, 1200×630.
+- [x] Open Graph image at `public/og/default.png`, 1200×630.
 
 **Lighting matters more than usual here.** Meadow is a paper-based palette
 and a dark ballroom shot punches a visible hole in the page. Daylight,
